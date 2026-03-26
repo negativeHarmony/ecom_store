@@ -1,0 +1,308 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: var(--font-family);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.navbarContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1.25rem, 4vw, 2.5rem);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.navbarLogo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.navbarLogo a:hover {
+  color: var(--primary);
+}
+
+.navbarSearch {
+  flex: 1;
+  max-width: 36rem;
+  margin: 0 clamp(1rem, 3vw, 1.875rem);
+  position: relative;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: stretch;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-xs);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), background var(--transition-base);
+}
+
+.searchContainer:focus-within {
+  border-color: var(--primary);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm), 0 0 0 3px var(--primary-subtle);
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  padding: 0.7rem 1rem;
+  font-size: 0.9375rem;
+  font-family: var(--font-family);
+  background: transparent;
+  outline: none;
+  color: var(--text-primary);
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.125rem;
+  border: none;
+  cursor: pointer;
+  background: var(--primary);
+  color: var(--text-inverse);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.searchButton:hover {
+  background: var(--primary-hover);
+}
+
+.searchButton:active {
+  transform: scale(0.98);
+}
+
+.searchIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--text-inverse);
+}
+
+.suggestions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 0.375rem);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.suggestionItem {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.65rem 0.875rem;
+  font-size: 0.875rem;
+  font-family: var(--font-family);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.suggestionItem:hover {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+[data-theme='dark'] .suggestionItem:hover {
+  background: var(--primary-subtle);
+}
+
+.navbarItems {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+}
+
+.navLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.navLink:hover {
+  color: var(--primary);
+  background: var(--primary-subtle);
+}
+
+.navIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-bottom: 0.2rem;
+  opacity: 0.92;
+  transition: opacity var(--transition-fast), color var(--transition-fast);
+}
+
+.navLink:hover .navIcon {
+  opacity: 1;
+  color: var(--primary);
+}
+
+.navText {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.cartContainer {
+  position: relative;
+}
+
+.cartCount {
+  position: absolute;
+  top: -0.35rem;
+  right: -0.35rem;
+  min-width: 1.125rem;
+  height: 1.125rem;
+  padding: 0 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.625rem;
+  font-weight: 700;
+  font-family: var(--font-family);
+  color: var(--text-inverse);
+  background: var(--danger);
+  border-radius: var(--radius-full);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.secondaryNav {
+  border-top: 1px solid var(--divider);
+  background: var(--bg);
+}
+
+.secondaryNavContainer {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  padding: 0.65rem clamp(1.25rem, 4vw, 2.5rem);
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.secondaryNavContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.secondaryNavLink {
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  white-space: nowrap;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.secondaryNavLink:hover {
+  color: var(--primary);
+  background: var(--primary-subtle);
+}
+
+.highlight {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.highlight:hover {
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 12%, transparent);
+}
+
+@media (max-width: 992px) {
+  .navbarContainer {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .navbarSearch {
+    margin: 0 0.75rem;
+  }
+
+  .secondaryNavContainer {
+    justify-content: flex-start;
+    padding: 0.65rem 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbarContainer {
+    flex-wrap: wrap;
+    row-gap: 0.75rem;
+  }
+
+  .navbarLogo {
+    order: 1;
+    flex: 1;
+  }
+
+  .navbarItems {
+    order: 2;
+  }
+
+  .navbarSearch {
+    order: 3;
+    flex: 100%;
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .navText {
+    display: none;
+  }
+
+  .navLink {
+    padding: 0.5rem;
+  }
+
+  .secondaryNavContainer {
+    gap: 0.5rem 1rem;
+  }
+
+  .secondaryNavLink {
+    font-size: 0.875rem;
+  }
+}

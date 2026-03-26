@@ -1,0 +1,229 @@
+/* OrderItems.module.css */
+.orderItemsContainer {
+  flex: 1;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.itemsTable {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  background-color: var(--bg-secondary);
+  padding: 12px 16px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 16px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.productCell {
+  display: flex;
+  flex-direction: column;
+}
+
+.productName {
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  text-align: left;
+  width: fit-content;
+  transition: color var(--transition-fast);
+}
+
+.removeBtn:hover {
+  text-decoration: underline;
+}
+
+.priceCell,
+.quantityCell,
+.totalCell {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  width: fit-content;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.quantityBtn {
+  background: var(--bg-secondary);
+  border: none;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text-primary);
+  transition: background-color var(--transition-fast);
+}
+
+.quantityBtn:hover {
+  background: var(--border-light);
+}
+
+.quantityValue {
+  padding: 0 12px;
+  min-width: 20px;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.continueShoppingBtn {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition:
+    background-color var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.continueShoppingBtn:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-muted);
+}
+
+.orderSummary {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.summaryTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+}
+
+.freeShipping {
+  color: var(--success);
+}
+
+.discount {
+  color: var(--danger);
+}
+
+.promoCode {
+  display: flex;
+  margin: 20px 0;
+  gap: 8px;
+}
+
+.promoInput {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+.promoInput:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.applyBtn {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition:
+    background-color var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.applyBtn:hover {
+  background-color: var(--border-light);
+  border-color: var(--text-muted);
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 16px;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.grandTotal {
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .tableHeader {
+    display: none;
+  }
+
+  .tableRow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .promoCode {
+    flex-direction: column;
+  }
+}

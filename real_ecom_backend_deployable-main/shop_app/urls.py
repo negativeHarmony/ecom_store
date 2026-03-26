@@ -1,0 +1,25 @@
+from django.urls import path
+from . import views
+urlpatterns = [
+    path("products", views.products, name="products"),
+    path("product_detail/<slug:slug>", views.product_detail, name="product_detail"),
+    path("categories/<slug:slug>", views.category_products, name="category_products"),
+    path("categories", views.list_categories, name="list_categories"),
+    path("search", views.search, name="search"),
+    path("cart_recommendations", views.cart_recommendations, name="cart_recommendations"),
+    path("banners", views.banners, name="banners"),
+    path("register", views.register, name="register"),
+    path("my_orders", views.my_orders, name="my_orders"),
+    path("add_item/", views.add_item, name="add_item"),
+    path('get_cart_count', views.get_cart_count, name="get_cart_count"),
+    path('get_cart', views.get_cart, name="get_cart"),
+    path('remove_items', views.remove_item, name='remove_item'),
+    path('update_item', views.update_CartItem, name="update_item"),
+    path('clear_cart', views.clear_cart, name="clear_cart"),
+    path('get_username', views.get_username, name="get_username"),
+    path('payment', views.pay_now, name="payment"),
+    path('profile', views.profile, name="profile"),
+    path('confirm_order', views.confirm_order, name="confirm_order"),
+    path('webhooks/yoco', views.yoco_webhook, name="yoco_webhook"),
+    path('webhooks/yoco/', views.yoco_webhook, name="yoco_webhook_slash"),
+]

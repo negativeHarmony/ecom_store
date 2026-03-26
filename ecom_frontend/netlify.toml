@@ -1,0 +1,13 @@
+[build]
+  base = "ecom_frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Set this to your deployed backend URL in hsoting service environment settings
+  # VITE_API_BASE_URL = "eg. https://your-backend.up.railway.app/"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

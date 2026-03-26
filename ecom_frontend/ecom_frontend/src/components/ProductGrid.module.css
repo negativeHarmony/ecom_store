@@ -1,0 +1,47 @@
+/* ProductGrid.module.css */
+
+.productGrid {
+  width: 100%;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--bg);
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+@media (max-width: 1200px) {
+  .gridContainer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 1.25rem);
+  }
+}
+
+@media (max-width: 900px) {
+  .gridContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .productGrid {
+    padding: 1rem 0.875rem;
+  }
+
+  .gridContainer {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  .gridContainer {
+    max-width: 1520px;
+    gap: 1.75rem;
+  }
+}

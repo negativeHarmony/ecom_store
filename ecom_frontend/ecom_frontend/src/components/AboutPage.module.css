@@ -1,0 +1,297 @@
+.aboutPage {
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.aboutHero {
+  background: linear-gradient(135deg, var(--primary) 0%, #312e81 100%);
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.aboutHero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: white;
+}
+
+.aboutHero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.missionSection {
+  padding: 5rem 0;
+  background: var(--bg);
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.75rem;
+  align-items: center;
+}
+
+.missionText h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.missionText p {
+  font-size: 1.0625rem;
+  margin-bottom: 1.25rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.missionImage .imagePlaceholder {
+  height: 350px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 1.125rem;
+  border: 1px solid var(--border);
+}
+
+.statsSection {
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.statsSection h2 {
+  font-size: 2.25rem;
+  margin-bottom: 3.5rem;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.statItem {
+  padding: 1.5rem;
+}
+
+.statItem h3 {
+  font-size: 2.75rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.statItem p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.valuesSection {
+  padding: 5rem 0;
+  background: var(--bg);
+}
+
+.valuesSection h2 {
+  text-align: center;
+  font-size: 2.25rem;
+  margin-bottom: 3.5rem;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.valueItem {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.valueItem:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.valueItem h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.valueItem p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.teamSection {
+  padding: 5rem 0;
+}
+
+.teamSection h2 {
+  text-align: center;
+  font-size: 2.25rem;
+  margin-bottom: 3.5rem;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.teamMember {
+  text-align: center;
+}
+
+.memberPhoto {
+  margin-bottom: 1.25rem;
+}
+
+.photoPlaceholder {
+  height: 180px;
+  width: 180px;
+  border-radius: var(--radius-full);
+  background: var(--bg-secondary);
+  margin: 0 auto;
+  border: 3px solid var(--border);
+}
+
+.teamMember h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.375rem;
+  color: var(--text-primary);
+}
+
+.teamMember p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.ctaSection {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--primary) 0%, #312e81 100%);
+  color: white;
+  text-align: center;
+}
+
+.ctaSection h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1rem;
+  color: white;
+  letter-spacing: -0.02em;
+}
+
+.ctaSection p {
+  font-size: 1.125rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btnPrimary,
+.btnSecondary {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all var(--transition-base);
+}
+
+.btnPrimary {
+  background: white;
+  color: var(--primary);
+}
+
+.btnPrimary:hover {
+  background: var(--primary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.btnSecondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: white;
+}
+
+@media (max-width: 992px) {
+  .missionGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .statsGrid,
+  .valuesGrid,
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .statsGrid,
+  .valuesGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutHero h1 {
+    font-size: 2.25rem;
+  }
+
+  .missionText h2,
+  .statsSection h2,
+  .valuesSection h2,
+  .teamSection h2,
+  .ctaSection h2 {
+    font-size: 1.75rem;
+  }
+}

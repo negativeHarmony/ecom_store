@@ -1,0 +1,31 @@
+/* Checkout.module.css */
+.checkoutContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background: var(--bg);
+  min-height: 100%;
+}
+
+.pageTitle {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+}
+
+.checkoutContent {
+  display: flex;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .checkoutContent {
+    flex-direction: column;
+  }
+
+  .pageTitle {
+    font-size: 24px;
+  }
+}

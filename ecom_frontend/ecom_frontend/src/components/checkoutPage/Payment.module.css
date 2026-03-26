@@ -1,0 +1,143 @@
+/* Payment.module.css */
+.paymentContainer {
+  flex: 1;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  max-width: 500px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.formSection {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.formSection:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.formTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.formInput,
+.formSelect {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+  font-size: 16px;
+  background: var(--surface);
+  color: var(--text-primary);
+  transition:
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.formInput:focus,
+.formSelect:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-subtle);
+}
+
+.formRow {
+  display: flex;
+  gap: 12px;
+}
+
+.formRow .formInput {
+  flex: 1;
+  margin-bottom: 12px;
+}
+
+.paymentMethods {
+  margin-bottom: 16px;
+}
+
+.paymentMethod {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.paymentRadio {
+  margin-right: 10px;
+  accent-color: var(--primary);
+}
+
+.paymentLabel {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.creditCardForm {
+  margin-top: 16px;
+}
+
+.payNowBtn {
+  width: 100%;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary-hover) 100%);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  margin: 24px 0 16px;
+  box-shadow: var(--shadow-md);
+  transition:
+    background var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-fast);
+}
+
+.payNowBtn:hover {
+  background: var(--primary-hover);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+
+.payNowBtn:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.securityNote {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.lockIcon {
+  margin-right: 6px;
+}
+
+@media (max-width: 768px) {
+  .paymentContainer {
+    max-width: 100%;
+  }
+
+  .formRow {
+    flex-direction: column;
+    gap: 0;
+  }
+}

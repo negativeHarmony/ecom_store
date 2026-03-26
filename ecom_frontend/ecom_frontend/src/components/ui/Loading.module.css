@@ -1,0 +1,264 @@
+/* src/components/CartLoading.module.css */
+.loadingContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.loadingContent {
+  text-align: center;
+  color: white;
+  max-width: 500px;
+  padding: 2rem;
+  position: relative;
+}
+
+/* Cart Container */
+.cartContainer {
+  position: relative;
+  width: 120px;
+  height: 100px;
+  margin: 0 auto 2rem;
+  animation: blastForward 2s infinite ease-in-out;
+}
+
+/* Shopping Cart */
+.cart {
+  position: relative;
+  width: 80px;
+  height: 50px;
+  margin: 0 auto;
+}
+
+.cartBody {
+  position: absolute;
+  width: 70px;
+  height: 30px;
+  background: white;
+  border-radius: 8px 8px 0 0;
+  top: 20px;
+  left: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cartBody::before {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 5px;
+  top: -15px;
+  left: 5px;
+}
+
+.cartWheels {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.wheel {
+  width: 15px;
+  height: 15px;
+  background: #1e293b;
+  border-radius: 50%;
+  border: 2px solid #94a3b8;
+  animation: spinWheel 0.8s infinite linear;
+}
+
+.wheel:nth-child(1) { left: 5px; }
+.wheel:nth-child(2) { right: 5px; }
+
+.cartHandle {
+  position: absolute;
+  width: 30px;
+  height: 5px;
+  background: white;
+  top: 15px;
+  right: -15px;
+  border-radius: 2px;
+  transform: rotate(-30deg);
+}
+
+/* Motion Lines */
+.motionLine {
+  position: absolute;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.6);
+  animation: motionLine 1.5s infinite linear;
+}
+
+.motionLine:nth-child(1) {
+  width: 40px;
+  top: 45px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.motionLine:nth-child(2) {
+  width: 30px;
+  top: 55px;
+  left: -60px;
+  animation-delay: 0.2s;
+}
+
+.motionLine:nth-child(3) {
+  width: 20px;
+  top: 65px;
+  left: -70px;
+  animation-delay: 0.4s;
+}
+
+/* Sparkle Effects */
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ffd700;
+  border-radius: 50%;
+  animation: sparkle 1.5s infinite ease-in-out;
+  opacity: 0;
+}
+
+.sparkle:nth-child(1) {
+  top: 30%;
+  left: 30%;
+  animation-delay: 0.3s;
+}
+
+.sparkle:nth-child(2) {
+  top: 60%;
+  right: 25%;
+  animation-delay: 0.8s;
+}
+
+.sparkle:nth-child(3) {
+  bottom: 20%;
+  left: 40%;
+  animation-delay: 1.2s;
+}
+
+/* Loading Text */
+.loadingText {
+  margin: 2rem 0;
+}
+
+.loadingText h2 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.loadingText p {
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+/* Progress Container */
+.progressContainer {
+  width: 200px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.progressBar {
+  height: 100%;
+  width: 30%;
+  background: linear-gradient(90deg, #ffd700, #ffed85);
+  border-radius: 3px;
+  animation: progress 1.5s infinite ease-in-out;
+}
+
+/* Animations */
+@keyframes blastForward {
+  0%, 100% {
+    transform: translateX(0) scale(1);
+  }
+  25% {
+    transform: translateX(20px) scale(1.05);
+  }
+  50% {
+    transform: translateX(40px) scale(1.1);
+  }
+  75% {
+    transform: translateX(20px) scale(1.05);
+  }
+}
+
+@keyframes spinWheel {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes motionLine {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(200px);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(180deg);
+  }
+}
+
+@keyframes progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .loadingContent {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .loadingText h2 {
+    font-size: 1.3rem;
+  }
+  
+  .cartContainer {
+    transform: scale(0.8);
+  }
+}

@@ -1,0 +1,67 @@
+# macOS
+.DS_Store
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+.envrc
+
+# Python
+__pycache__/
+*.py[codz]
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+develop-eggs/
+lib/
+lib64/
+sdist/
+var/
+wheels/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+*.log
+local_settings.py
+staticfiles/
+media/
+
+# Virtual environments
+.venv
+venv/
+virt/
+env/
+ENV/
+
+# Node / frontend
+node_modules/
+ecom_frontend/ecom_frontend/dist/
+
+# Coverage / testing
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Misc
+*.rdb
+*.pid
+.ruff_cache/
